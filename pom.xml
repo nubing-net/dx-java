@@ -244,15 +244,15 @@
 
     <distributionManagement>
         <repository>
-            <id>internal</id>
+            <id>nubing-publisher-releases</id>
             <name>nubing-internal</name>
-            <url>http://juicebox:8080/archiva/repository/internal/</url>
+            <url>https://maven.hq.lobo.ar/releases/</url>
         </repository>
 
         <snapshotRepository>
-            <id>snapshots</id>
+            <id>nubing-publisher-snapshots</id>
             <name>nubing-snapshot</name>
-            <url>http://juicebox:8080/archiva/repository/snapshots/</url>
+            <url>https://maven.hq.lobo.ar/snapshots/</url>
         </snapshotRepository>
     </distributionManagement>
 
